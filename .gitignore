@@ -1,0 +1,4 @@
+tools/.azure_key
+*.key
+.env
+__pycache__/
